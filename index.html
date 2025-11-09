@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Conversor de monedas Nacional</title>
+
+  <!-- Chart.js -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Conversor de monedas Nacional</h1>
+
+    <div class="card">
+      <div>
+        <div class="label">Pesos CLP</div>
+        <input id="monto" type="number" min="0" step="100" placeholder="Ingrese el monto en CLP" />
+      </div>
+
+      <div>
+        <div class="label">Moneda a convertir</div>
+        <select id="moneda"></select>
+      </div>
+
+      <button id="btn">Buscar</button>
+      <div id="msg" class="error" aria-live="polite"></div>
+      <div id="resultado" class="result">Resultado: —</div>
+    </div>
+
+    <div class="panel">
+      <canvas id="chart" height="260"></canvas>
+      <div class="hint">Historial últimos 10 días (valor en CLP de la moneda seleccionada)</div>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="./js/app.js"></script>
+</body>
+</html>
